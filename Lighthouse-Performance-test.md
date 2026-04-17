@@ -44,6 +44,9 @@
 - Hetzelfde als op mobile
 
 # 3. WebPageTest
+## waterfall:
+
+<img width="1818" height="2047" alt="export_04172026112931" src="https://github.com/user-attachments/assets/e38697e3-f8e1-43f0-91f6-4dfb06f235ff" />
 
 
 
